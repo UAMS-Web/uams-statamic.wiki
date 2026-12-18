@@ -17,6 +17,7 @@
 **Reference**
 
 *   [Web server configuration](Web-server-configuration)
+*   [Page request cost](Page-request-cost)
 *   [Repository documentation](Repository-documentation)
 
 **Project**
