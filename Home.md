@@ -9,7 +9,7 @@ The pages are written in [`docs/wiki/`](https://github.com/UAMS-Web/uams-statami
 
 ## Guides
 
-*   [Deploying](Deploying): the deploy scripts for Ploi and Forge, step by step.
+*   [Deploying](Deploying): the deploy scripts for Ploi and Forge, step by step, and the workflow that deploys a release to the test server.
 *   [Working copies of people entries](Working-copies-of-people-entries): turning on the review step for `people` entries, and keeping pending changes across deploys.
 
 ## Troubleshooting
@@ -20,6 +20,7 @@ The pages are written in [`docs/wiki/`](https://github.com/UAMS-Web/uams-statami
 
 *   [Web server configuration](Web-server-configuration): the NGINX settings that let browsers cache static files.
 *   [Page request cost](Page-request-cost): where a request the page cache misses spends its time, measured.
+*   [Continuous integration](Continuous-integration): running a package's tests inside the site, and reading the result.
 *   [Repository documentation](Repository-documentation): where the decision log, runbooks, specifications and schema notes live in the repository.
 
 ## Project

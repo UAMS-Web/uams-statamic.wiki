@@ -18,6 +18,7 @@
 
 *   [Web server configuration](Web-server-configuration)
 *   [Page request cost](Page-request-cost)
+*   [Continuous integration](Continuous-integration)
 *   [Repository documentation](Repository-documentation)
 
 **Project**
